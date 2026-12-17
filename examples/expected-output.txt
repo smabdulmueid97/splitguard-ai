@@ -1,0 +1,9 @@
+SplitGuard verdict: leaked
+Score: 12.5 / 100, grade F
+Train rows: 8, test rows: 6
+Exact leaks: 1 (16.7% of test)
+Near leaks at 0.8: 1 (16.7% of test)
+Personal data rows: train 0, test 1
+Label shift, total variation: 0.375
+  exact, train row 0 = test row 0: the morning ferry crossed the harbour in twenty minutes and the crew served hot tea!
+  near 0.8333, train row 6 ~ test row 1: The evening crossing was calm and the sunset over the water was lovely
