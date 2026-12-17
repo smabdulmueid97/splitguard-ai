@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SplitGuard AI</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <main>
+    <h1>SplitGuard AI</h1>
+    <p class="lede">Paste a train split and a test split, one example per line.
+    SplitGuard flags exact copies, near copies, personal data and label shift
+    before a leaked test set flatters your score. Add a label with a pipe,
+    like <code>positive | the ferry was fast</code>.</p>
+
+    <section class="grid">
+      <label>Train split
+        <textarea id="train" rows="10" spellcheck="false"></textarea>
+      </label>
+      <label>Test split
+        <textarea id="test" rows="10" spellcheck="false"></textarea>
+      </label>
+    </section>
+
+    <section class="controls">
+      <label>Near duplicate threshold
+        <input id="threshold" type="number" min="0" max="1" step="0.05" value="0.8">
+      </label>
+      <button id="run" type="button">Check splits</button>
+      <button id="demo" type="button">Load ferry example</button>
+    </section>
+
+    <section id="result" aria-live="polite"></section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
