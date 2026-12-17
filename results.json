@@ -1,0 +1,16 @@
+{
+  "seed": 20261217,
+  "train_rows": 400,
+  "test_rows": 200,
+  "planted_exact": 30,
+  "found_exact": 30,
+  "planted_near": 20,
+  "found_near": 20,
+  "planted_personal": 10,
+  "found_personal": 10,
+  "false_exact": 0,
+  "false_near": 0,
+  "score": 36.2,
+  "grade": "F",
+  "verdict": "leaked"
+}
