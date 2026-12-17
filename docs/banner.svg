@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <rect width="1200" height="300" fill="#0f2e1d"/>
+  <rect x="70" y="70" width="300" height="160" rx="16" fill="#ffffff" opacity="0.08"/>
+  <rect x="830" y="70" width="300" height="160" rx="16" fill="#ffffff" opacity="0.08"/>
+  <text x="220" y="140" font-family="sans-serif" font-size="34" font-weight="700" fill="#ffffff" text-anchor="middle">TRAIN</text>
+  <text x="220" y="185" font-family="sans-serif" font-size="22" fill="#b7e4c7" text-anchor="middle">400 rows</text>
+  <text x="980" y="140" font-family="sans-serif" font-size="34" font-weight="700" fill="#ffffff" text-anchor="middle">TEST</text>
+  <text x="980" y="185" font-family="sans-serif" font-size="22" fill="#fecaca" text-anchor="middle">30 leaked rows</text>
+  <line x1="390" y1="150" x2="810" y2="150" stroke="#f59e0b" stroke-width="5" stroke-dasharray="14 10"/>
+  <circle cx="600" cy="150" r="46" fill="#f59e0b"/>
+  <text x="600" y="166" font-family="sans-serif" font-size="44" font-weight="800" fill="#0f2e1d" text-anchor="middle">!</text>
+  <text x="600" y="70" font-family="sans-serif" font-size="54" font-weight="800" fill="#ffffff" text-anchor="middle">SplitGuard AI</text>
+  <text x="600" y="268" font-family="sans-serif" font-size="25" fill="#d1fae5" text-anchor="middle">Exact leaks, near copies, personal data and label shift, checked before training</text>
+</svg>
